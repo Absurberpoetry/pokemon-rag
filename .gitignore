@@ -1,0 +1,18 @@
+# Intermediate raw downloads & caches
+data/raw_cache/
+data/pokemon_colab_bundle.json.gz
+data/annotation_batches/
+
+# Model checkpoints & local outputs (published on Hugging Face Hub)
+output/
+models/
+*.safetensors
+*.bin
+*.onnx
+
+# Python / environment
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.DS_Store

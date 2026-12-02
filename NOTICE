@@ -1,0 +1,20 @@
+Required Notice: Copyright (c) 2026 Absurberpoetry (pokemon-rag)
+
+1. Code, Scripts & Domain Fine-Tuned Weights:
+   Licensed under the PolyForm Noncommercial License 1.0.0
+   (https://polyformproject.org/licenses/noncommercial/1.0.0).
+   Direct commercial use, paid hosting/SaaS, or commercial resale without prior
+   written permission from the copyright holder is strictly prohibited.
+
+2. Knowledge Base Plain-Text Data (`data/`):
+   Aggregated from open community data sources:
+   - 神奇宝贝百科 / 52Poké Wiki (https://wiki.52poke.com) — CC BY-NC-SA 3.0
+   - Pokémon Showdown (https://github.com/smogon/pokemon-showdown) — MIT License
+   - PokéAPI (https://github.com/PokeAPI/pokeapi) — BSD-3-Clause License
+   Combined derivative text dataset is distributed under CC BY-NC-SA 3.0
+   (Non-Commercial, ShareAlike, Attribution required).
+
+禁止直接商业使用说明：
+- 本项目代码、脚本、微调模型权重及衍生数据集均仅限个人学习、开源交流与非商业研究使用。
+- 未经版权方书面授权，禁止将本项目直接用于任何商业用途、收费服务或转售。
+- 本项目不包含任何宝可梦官方图片、模型贴图、音频或专有美术资产。

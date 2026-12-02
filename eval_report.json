@@ -1,0 +1,41 @@
+{
+  "base_model": "BAAI/bge-m3",
+  "gpu": "NVIDIA L4 (22.0 GB)",
+  "epochs": 3,
+  "batch_size": 32,
+  "lr": 2e-05,
+  "loss": "MultipleNegativesRankingLoss (BatchSamplers.NO_DUPLICATES)",
+  "train_seconds": 1202.5,
+  "dataset": {
+    "corpus_docs": 2866,
+    "train_pairs": 7309,
+    "eval_pairs": 434,
+    "sources": [
+      "https://wiki.52poke.com (CC BY-NC-SA 3.0)",
+      "https://github.com/smogon/pokemon-showdown (MIT)",
+      "https://github.com/PokeAPI/pokeapi (BSD-3-Clause)"
+    ]
+  },
+  "before": {
+    "recall@1": 0.4562,
+    "recall@3": 0.6843,
+    "recall@5": 0.7373,
+    "recall@10": 0.8088,
+    "mrr@10": 0.5818
+  },
+  "after": {
+    "recall@1": 0.8134,
+    "recall@3": 0.9562,
+    "recall@5": 0.9816,
+    "recall@10": 0.9977,
+    "mrr@10": 0.8885
+  },
+  "after_fp16": {
+    "recall@1": 0.8134,
+    "recall@3": 0.9562,
+    "recall@5": 0.9816,
+    "recall@10": 0.9977,
+    "mrr@10": 0.8885,
+    "size_mb": 1099.3
+  }
+}
